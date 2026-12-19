@@ -1,6 +1,6 @@
 ---
 name: sigmaos-okular-maintenance
-description: Maintain SigmaOS-okular (system): SigmaOS integration for Okular document viewer: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-okular (system): SigmaOS integration for Okular document viewer: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-okular Maintenance & Parity Skill
